@@ -1,0 +1,6 @@
+{
+  "name": "Artify — Digital Art & Logo Marketplace",
+  "description": "Curated digital art, logo designs, illustrations, branding kits, templates, and AI design studio marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
