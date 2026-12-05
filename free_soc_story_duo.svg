@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#BE123C" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <rect x="235" y="140" width="98" height="170" rx="10" fill="#FFFFFF" stroke="#BE123C" stroke-width="2"/>
+        <rect x="351" y="125" width="98" height="185" rx="10" fill="#BE123C" opacity="0.88"/>
+        <rect x="467" y="140" width="98" height="170" rx="10" fill="#FFFFFF" stroke="#BE123C" stroke-width="2"/>
+        <circle cx="400" cy="195" r="24" fill="#FFFFFF" opacity="0.9"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#4C0519">LAUNCH STORY</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#BE123C">VERTICAL FRAME DUO</text>
+</svg>

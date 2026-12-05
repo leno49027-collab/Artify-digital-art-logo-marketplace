@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#2563EB" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <rect x="240" y="135" width="320" height="190" rx="12" fill="#F8FAFC" stroke="#2563EB" stroke-width="2.5"/>
+        <rect x="264" y="160" width="110" height="140" rx="8" fill="#2563EB" opacity="0.22"/>
+        <rect x="394" y="165" width="140" height="16" rx="4" fill="#2563EB"/>
+        <rect x="394" y="196" width="120" height="10" rx="4" fill="#0F172A" opacity="0.35"/>
+        <rect x="394" y="216" width="96" height="10" rx="4" fill="#0F172A" opacity="0.22"/>
+        <circle cx="420" cy="270" r="18" fill="#2563EB" opacity="0.8"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#0F172A">CASE BRIEF</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#2563EB">MODULAR ONE-PAGER</text>
+</svg>

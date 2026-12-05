@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF5FF"/>
+      <stop offset="100%" stop-color="#F3E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#6B21A8" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <polygon points="340,175 460,175 425,245 375,245" fill="#6B21A8" opacity="0.85"/>
+        <rect x="365" y="252" width="70" height="58" rx="10" fill="none" stroke="#6B21A8" stroke-width="4"/>
+        <line x1="400" y1="245" x2="400" y2="276" stroke="#6B21A8" stroke-width="4"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#1E1B4B">POUR OVER</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#6B21A8">EDITORIAL SERIES</text>
+</svg>

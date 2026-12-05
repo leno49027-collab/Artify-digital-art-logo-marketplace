@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#C2410C" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <path d="M280 320 V220 A120 120 0 0 1 520 220 V320 Z" fill="#C2410C" opacity="0.2"/>
+        <path d="M325 320 V235 A75 75 0 0 1 475 235 V320 Z" fill="#C2410C" opacity="0.78"/>
+        <circle cx="400" cy="182" r="22" fill="#FFF7ED"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#292524">TERRACOTTA DUNE</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#C2410C">ARCHITECTURAL ARCHES</text>
+</svg>

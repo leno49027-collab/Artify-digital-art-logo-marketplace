@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#D97706" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <circle cx="400" cy="235" r="82" fill="none" stroke="#D97706" stroke-width="3" stroke-dasharray="8 6"/>
+        <path d="M350 230 C350 278 450 278 450 230 Z" fill="#D97706"/>
+        <path d="M385 182 Q395 162 385 148 M412 182 Q422 162 412 148" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#F8FAFC">KANSO</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#D97706">ARTISAN MATCHA HOUSE</text>
+</svg>

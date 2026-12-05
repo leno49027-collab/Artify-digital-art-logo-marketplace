@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#0F766E" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <rect x="260" y="135" width="130" height="86" rx="8" fill="#0F766E" opacity="0.85"/>
+        <rect x="408" y="135" width="130" height="86" rx="8" fill="#0F766E" opacity="0.22"/>
+        <rect x="260" y="236" width="130" height="86" rx="8" fill="#0F766E" opacity="0.22"/>
+        <rect x="408" y="236" width="130" height="86" rx="8" fill="#0F766E" opacity="0.5"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#0F172A">FOLIO GRID</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#0F766E">RESUME & CASE LAYOUT</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1F2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <circle cx="400" cy="235" r="84" fill="#F59E0B" opacity="0.92"/>
+        <circle cx="436" cy="215" r="72" fill="#111827"/>
+        <line x1="250" y1="235" x2="550" y2="235" stroke="#F9FAFB" stroke-width="1.5" opacity="0.35"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#F9FAFB">LUNAR EQUINOX</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#F59E0B">GEOMETRIC EDITION</text>
+</svg>

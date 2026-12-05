@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFEFF"/>
+      <stop offset="100%" stop-color="#CFFAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="20" fill="none" stroke="#0E7490" stroke-opacity="0.18" stroke-width="2"/>
+  
+        <rect x="250" y="130" width="300" height="200" rx="18" fill="#ECFEFF" stroke="#0E7490" stroke-width="2" opacity="0.85"/>
+        <path d="M250 245 Q325 195 400 245 T550 245 L550 330 L250 330 Z" fill="#0E7490" opacity="0.25"/>
+        <path d="M250 275 Q325 225 400 275 T550 275 L550 330 L250 330 Z" fill="#0E7490" opacity="0.6"/>
+        <circle cx="485" cy="180" r="24" fill="#0E7490"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#0F172A">HORIZON</text>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#0E7490">COASTAL DESIGN CO.</text>
+</svg>
